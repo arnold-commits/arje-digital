@@ -122,9 +122,9 @@ export default function GetHelpPage() {
       <section className="max-w-4xl mx-auto px-2 sm:px-6 pb-20">
         <div className="rounded-2xl border border-[#1a1a2e]/10 bg-white p-2 sm:p-4 shadow-sm">
           <iframe
-            src="https://form.jotform.com/261375188338062"
+            src="https://form.fillout.com/t/wf7VD7g9d9us"
             title="Get help intake form"
-            allow="geolocation; microphone; camera; fullscreen"
+            allow="fullscreen"
             allowFullScreen
             loading="lazy"
             className="w-full"
