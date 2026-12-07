@@ -129,7 +129,7 @@ export default function GetHelpPage() {
             loading="lazy"
             className="w-full"
             style={{
-              minHeight: "920px",
+              minHeight: "1600px",
               border: "none",
             }}
           />
