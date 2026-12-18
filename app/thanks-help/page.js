@@ -10,7 +10,7 @@ export default function ThanksHelpPage() {
   const steps = [
     'Within 24 business hours, Arnold reviews your submission.',
     "You'll receive one of three responses by email: a custom quote, a tier recommendation, or a few follow-up questions.",
-    'If anything\u2019s urgent, reply to the autoresponder email or text (702) 850-6401.',
+    'If anything\u2019s urgent, reply to the autoresponder email or text (201) 433-3306.',
   ]
 
   return (
