@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import TrackedLink from '@/components/TrackedLink'
+import OwnOffer from '@/components/OwnOffer'
 
 // Every entry is in the static HTML; search and category buttons only hide entries.
 export default function SellerResources({ categories, resources }) {
@@ -65,6 +66,7 @@ export default function SellerResources({ categories, resources }) {
                 </li>
               ))}
             </ul>
+            {c.offer && <OwnOffer name={c.offer.name} text={c.offer.text} placement={`seller_resources_${c.id}`} />}
             {c.next && (
               <p className="text-sm text-[#444] leading-relaxed mt-2 border-t border-navy/10 pt-5">
                 {c.next.text}{' '}
