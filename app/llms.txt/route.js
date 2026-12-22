@@ -34,6 +34,7 @@ const GUIDES = [
   { name: 'How Many Clients Can a Solo CPA Handle?', url: `${siteConfig.url}/solo-cpa-client-capacity-calculator/`, text: 'Capacity math by service tier, the cognitive ceiling, and when to hire vs raise rates.' },
   { name: 'Free Books Health Check for Amazon and eBay Sellers', url: `${siteConfig.url}/books-health-check/`, text: 'Free self-check for sellers on QuickBooks Online: answer questions with QuickBooks open and see which warning signs show up in books that balance but may still be wrong. No login, no email; answers stay in the browser.' },
   { name: 'Amazon and eBay Seller Bookkeeping Resources', url: `${siteConfig.url}/seller-bookkeeping-resources/`, text: 'Free directory of checked links to IRS, Amazon, eBay, QuickBooks and state pages, sorted by the seller bookkeeping or tax question each one answers.' },
+  { name: 'Why Your Amazon 1099-K Doesn’t Match Your Reports or Payouts', url: `${siteConfig.url}/amazon-1099-k-reconciliation/`, text: 'Why the form differs from Seller Central reports and bank deposits (gross sales, shipment date versus order date), how to tie them, and a free in-browser calculator.' },
 ]
 
 function productLine(p) {
