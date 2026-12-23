@@ -35,6 +35,7 @@ const GUIDES = [
   { name: 'Free Books Health Check for Amazon and eBay Sellers', url: `${siteConfig.url}/books-health-check/`, text: 'Free self-check for sellers on QuickBooks Online: answer questions with QuickBooks open and see which warning signs show up in books that balance but may still be wrong. No login, no email; answers stay in the browser.' },
   { name: 'Amazon and eBay Seller Bookkeeping Resources', url: `${siteConfig.url}/seller-bookkeeping-resources/`, text: 'Free directory of checked links to IRS, Amazon, eBay, QuickBooks and state pages, sorted by the seller bookkeeping or tax question each one answers.' },
   { name: 'Why Your Amazon 1099-K Doesn’t Match Your Reports or Payouts', url: `${siteConfig.url}/amazon-1099-k-reconciliation/`, text: 'Why the form differs from Seller Central reports and bank deposits (gross sales, shipment date versus report date), how to tie them, and a free in-browser calculator.' },
+  { name: 'Amazon FBA Fee Changes for 2027', url: `${siteConfig.url}/amazon-fba-fee-changes-2027/`, text: 'US FBA fee changes by start date (January 15, February 1 and February 17, 2027), old and new fulfillment and storage rates, and what to update in the books.' },
 ]
 
 function productLine(p) {
