@@ -70,16 +70,16 @@ function Table({ caption, head, rows }) {
   return (
     <div className="overflow-x-auto my-6 border border-navy/15 rounded-lg bg-white" tabIndex={0} role="region" aria-label={caption}>
       <table className="w-full text-sm text-left text-[#444]">
-        <caption className="text-left text-xs text-gray-600 px-4 pt-3 pb-2">{caption}</caption>
+        <caption className="text-left text-xs text-gray-600 px-2 sm:px-4 pt-3 pb-2">{caption}</caption>
         <thead className="bg-navy text-white">
-          <tr>{head.map(h => <th key={h} scope="col" className="px-4 py-3 font-bold align-bottom">{h}</th>)}</tr>
+          <tr>{head.map(h => <th key={h} scope="col" className="px-2 sm:px-4 py-3 font-bold align-bottom">{h}</th>)}</tr>
         </thead>
         <tbody>
           {rows.map(r => (
             <tr key={r.join('|')} className="border-t border-navy/10 align-top">
               {r.map((c, i) => i === 0
-                ? <th key={i} scope="row" className="px-4 py-3 font-bold text-navy">{c}</th>
-                : <td key={i} className="px-4 py-3">{c}</td>)}
+                ? <th key={i} scope="row" className="px-2 sm:px-4 py-3 font-bold text-navy">{c}</th>
+                : <td key={i} className="px-2 sm:px-4 py-3">{c}</td>)}
             </tr>
           ))}
         </tbody>
