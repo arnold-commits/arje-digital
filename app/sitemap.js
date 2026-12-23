@@ -20,7 +20,7 @@ const PRODUCTS_DATA_UPDATED = '2026-10-31' // last material change to the produc
 
 const staticRoutes = [
   { path: '/', lastModified: '2026-12-23', changeFrequency: 'weekly', priority: 1.0 },
-  { path: '/products/', lastModified: '2026-11-04', changeFrequency: 'weekly', priority: 0.9 },
+  { path: '/products/', lastModified: '2026-12-23', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/get-help/', lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/foundation-diagnosis/', lastModified: '2026-10-31', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/books-health-check/', lastModified: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
