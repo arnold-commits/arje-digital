@@ -128,7 +128,7 @@ export default function AmazonFbaFeeChanges2027() {
         rows={STORAGE_ROWS}
       />
       <div className="blog-content">
-        <p>The earlier column leaves out the storage utilization surcharge, which only some sellers paid. If you paid it, your increase is smaller, or your cost may even fall. Dangerous goods, oversize items and stock older than 365 days have their own rates. Clothing, shoes, bags, jewelry and watches get lower rates from 181 to 270 days, but they were exempt from the aged surcharge at those ages before, so their standard-size rate still goes from $0.78 to $1.78. From October to December, Amazon adds $1.62 per cubic foot for standard-size items and $0.84 for bulky and oversize.</p>
+        <p>The earlier column leaves out the storage utilization surcharge, which only some sellers paid. If you paid it, that charge ends on February 1. Dangerous goods, oversize items and stock older than 365 days have their own rates. Clothing, shoes, bags, jewelry and watches get lower rates from 181 to 270 days, but they were exempt from the aged surcharge at those ages before, so their standard-size rate still goes from $0.78 to $1.78. As now, storage costs more from October to December: Amazon adds $1.62 per cubic foot for standard-size items and $0.84 for bulky and oversize.</p>
 
         <h2>What else is new?</h2>
         <ul>
