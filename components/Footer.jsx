@@ -27,6 +27,7 @@ export default function Footer() {
               { label: 'Products', href: '/products' },
               { label: 'Automation Bundle', href: 'https://arjebookkeeping.gumroad.com/l/ultimate-bundle', external: true },
               { label: 'Seller Resources', href: '/seller-bookkeeping-resources' },
+              { label: 'Amazon 1099-K Guide', href: '/amazon-1099-k-reconciliation' },
               { label: 'Blog', href: '/blog' },
               { label: 'About', href: '/about' },
               { label: 'Affiliates', href: '/affiliates' },

@@ -14,8 +14,8 @@ export default function Home() {
         <div className="max-w-3xl mx-auto px-5 py-24 text-center relative">
           <p className="animate-fade-up stagger-1 text-gold text-xs font-bold tracking-[3px] uppercase mb-5">Tax Preparer · IRS PTIN Holder · Henderson, NV</p>
           <h1 className="animate-fade-up stagger-2 font-display font-extrabold text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1] mb-6">
-            Stop drowning in<br />paperwork.{' '}
-            <span className="gradient-text">Start scaling.</span>
+            Bookkeeping and cleanup for{' '}
+            <span className="gradient-text">Amazon sellers.</span>
           </h1>
           <p className="animate-fade-up stagger-3 text-white/60 text-lg leading-relaxed max-w-xl mx-auto mb-10">
             Bookkeeping, cleanup, and tax help for Amazon FBA sellers — plus templates and automations for bookkeepers and tax preparers. 100% Google Workspace.
@@ -105,17 +105,23 @@ export default function Home() {
               : <div key={item.title}>{card}</div>
           })}
         </div>
+        <p className="text-center text-gray-500 text-sm mt-8">
+          Selling on Amazon?{' '}
+          <Link href="/amazon-1099-k-reconciliation" className="text-teal font-bold underline">
+            See why your 1099-K doesn&rsquo;t match your payouts
+          </Link>
+        </p>
       </section>
 
       {/* CTA */}
       <section className="max-w-3xl mx-auto px-5 mb-20 text-center">
         <div className="bg-white rounded-2xl p-10 md:p-14 border border-gray-100 shadow-sm">
-          <p className="text-teal text-xs font-bold tracking-[3px] uppercase mb-3">Ready to Automate?</p>
-          <h2 className="font-display font-bold text-3xl text-navy mb-4">Get the complete system for $197</h2>
-          <p className="text-gray-500 mb-8 max-w-md mx-auto">One-time payment. No subscriptions. 60-day money-back guarantee. Start onboarding clients on autopilot this weekend.</p>
-          <a href="https://arjebookkeeping.gumroad.com/l/ultimate-bundle" target="_blank" rel="noopener" className="inline-block px-10 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-all text-sm tracking-wide">
-            Get the Automation Bundle →
-          </a>
+          <p className="text-teal text-xs font-bold tracking-[3px] uppercase mb-3">Not sure your books are right?</p>
+          <h2 className="font-display font-bold text-3xl text-navy mb-4">Start with the $495 Foundation Diagnosis</h2>
+          <p className="text-gray-500 mb-8 max-w-md mx-auto">A read-only forensic review of your QuickBooks. You get a written verdict and a real cleanup quote in 5 business days, credited 100% toward your cleanup or monthly bookkeeping within 30 days of your report.</p>
+          <TrackedLink href="/foundation-diagnosis" event="diagnosis_cta_click" data={{ placement: 'home_closing' }} className="inline-block px-10 py-4 bg-teal text-white font-bold rounded-lg hover:bg-teal-dark transition-all text-sm tracking-wide">
+            See the Foundation Diagnosis →
+          </TrackedLink>
         </div>
       </section>
     </>
