@@ -85,7 +85,7 @@ export default function Bookkeeping() {
         <div className="max-w-2xl mx-auto bg-white rounded-xl p-6 text-center border border-gray-100 shadow-sm animate-fade-up stagger-1">
           <p className="text-gold text-xs font-bold tracking-[3px] uppercase mb-2">Spots Remaining</p>
           <div className="font-display font-extrabold text-5xl text-navy">{spotsRemaining}<span className="text-gray-300 text-3xl"> / 10</span></div>
-          <p className="text-gray-500 text-xs font-medium mt-2 tracking-wide uppercase">Updated daily · First come, first served</p>
+          <p className="text-gray-500 text-xs font-medium mt-2 tracking-wide uppercase">First come, first served</p>
         </div>
       </section>
 

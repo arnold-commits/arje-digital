@@ -72,6 +72,10 @@ export default function GetHelpPage() {
           >
             Take the free Books Health Check
           </TrackedLink>
+          . Amazon 1099-K not matching your payouts?{" "}
+          <a href="/amazon-1099-k-reconciliation/" className="font-semibold text-[#1e7a6f] underline">
+            Start with the 1099-K guide
+          </a>
           .
         </p>
         <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">

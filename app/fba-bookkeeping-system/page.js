@@ -6,7 +6,7 @@ export const metadata = {
 const faqs = [
   {
     q: 'What is the best bookkeeping software for Amazon FBA sellers?',
-    a: 'The best bookkeeping system for FBA sellers is one that tracks COGS by SKU, categorizes FBA fees automatically, and provides real profit visibility after all Amazon-specific costs. Generic tools like QuickBooks require significant manual customization to handle FBA’s fee complexity, and settlement-connector tools like A2X handle the settlement translation but not the judgment calls. Many sellers run QuickBooks Online plus a disciplined settlement-reconciliation process; ShelfKeeper is being purpose-built for the ongoing tracking layer.',
+    a: 'The best bookkeeping system for FBA sellers is one that tracks COGS by SKU, categorizes FBA fees automatically, and provides real profit visibility after all Amazon-specific costs. Generic tools like QuickBooks require significant manual customization to handle FBA’s fee complexity, and settlement-connector tools like A2X handle the settlement translation but not the judgment calls. Many sellers run QuickBooks Online plus a disciplined settlement-reconciliation process.',
   },
   {
     q: 'Do Amazon FBA sellers need separate bookkeeping software?',
@@ -127,6 +127,10 @@ export default function FBABookkeepingSystem() {
 
         <p>My own position is tool-independent: I’m familiar with A2X-style settlement logic and don’t depend on any single connector — which is how I fix books that were never set up on one. Pick the tool that fits your volume; the method underneath is the same either way.</p>
 
+        <h2>Why doesn’t your 1099-K match your payouts?</h2>
+
+        <p>For the same reason one deposit doesn’t match one period’s sales: the form shows what buyers paid, before fees and refunds, and your payouts are net. The steps to tie the two together, with a free calculator, are in <a href="/amazon-1099-k-reconciliation/">Why your Amazon 1099-K doesn’t match your reports or payouts</a>.</p>
+
         <h2>Claim your FBA reimbursements first</h2>
 
         <p>Before you invest in a full bookkeeping setup, check the money Amazon may already owe you. Most FBA sellers are leaving cash on the table from inventory Amazon has lost or damaged. The <a href="/products/fba-reimbursement-calculator/">FBA Reimbursement Calculator</a> ($19.99) walks you through Amazon's 60-day claim window, classifies losses by type, and produces a claim-ready summary you can submit through Seller Central.</p>
@@ -145,9 +149,9 @@ export default function FBABookkeepingSystem() {
 
         <p>If any of those describes your file, <a href="/get-help/">get help with your books here</a>. The engagement is diagnosis-first: assess the condition of the foundation on a fixed fee, then quote the cleanup from evidence instead of guesswork — so you’re never buying an open-ended cleanup on an estimate somebody made from a transaction count.</p>
 
-        <h2>Ongoing bookkeeping: ShelfKeeper</h2>
+        <h2>Ongoing bookkeeping</h2>
 
-        <p>For ongoing month-to-month tracking, ShelfKeeper is being built specifically for Amazon FBA sellers: COGS by SKU, automatic FBA fee categorization, and a real profit dashboard that accounts for every Amazon-specific cost category. ShelfKeeper is currently in private beta — <a href="https://arjebookkeeping.gumroad.com/l/zwuld">join the free waitlist</a> for early access when it launches.</p>
+        <p>Once the books are right, the monthly job is to keep the same method going: post every settlement, tie it to the bank, roll the reserve forward, and update cost of goods sold by SKU. If you would rather hand that off, <a href="/get-help/">tell us where your books stand</a>.</p>
 
         <div style={{ background: 'var(--cream)', border: '1px solid #e5e7eb', borderRadius: '12px', padding: '1.75rem 1.75rem 1.5rem', margin: '2.75rem 0' }}>
           <h3 style={{ marginTop: 0 }}>Think your books have this problem?</h3>
