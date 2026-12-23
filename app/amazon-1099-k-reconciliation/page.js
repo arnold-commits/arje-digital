@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Amazon1099KCheck from '@/components/Amazon1099KCheck'
+import Check1099KOffer from '@/components/Check1099KOffer'
 import OwnOffer from '@/components/OwnOffer'
 import TrackedLink from '@/components/TrackedLink'
 import { siteConfig } from '@/lib/data'
@@ -73,6 +74,8 @@ export default function Amazon1099KReconciliation() {
       </div>
 
       <Amazon1099KCheck />
+
+      <Check1099KOffer placement="amazon_1099k" />
 
       <div className="blog-content">
         <h2>What if there is still a difference?</h2>
