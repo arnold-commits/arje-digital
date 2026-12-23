@@ -7,8 +7,9 @@ import { siteConfig } from '@/lib/data'
 const PAGE_URL = `${siteConfig.url}/amazon-1099-k-reconciliation/`
 const TITLE = 'Why Your Amazon 1099-K Doesn’t Match Your Reports or Payouts'
 const DESCRIPTION =
-  'Amazon’s 1099-K counts gross sales by shipment date. Your payouts are net, and your reports use order date. See how to tie them, with a free calculator.'
-const UPDATED = '2026-12-22'
+  'Amazon’s 1099-K counts gross sales by shipment date. Your payouts are net, and your reports can use another date. See how to tie them, with a free calculator.'
+const PUBLISHED = '2026-12-22'
+const UPDATED = '2026-12-23'
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -24,13 +25,14 @@ const jsonLd = {
   headline: TITLE,
   description: DESCRIPTION,
   url: PAGE_URL,
-  datePublished: UPDATED,
+  datePublished: PUBLISHED,
   dateModified: UPDATED,
   author: { '@type': 'Person', name: 'Arnold Dizon', url: `${siteConfig.url}/about/` },
   publisher: { '@type': 'Organization', name: siteConfig.name, url: siteConfig.url },
 }
 
 const AMAZON_DETAIL = 'https://sellercentral.amazon.com/help/hub/reference/external/G7FRLEU6KSM3CDEJ'
+const AMAZON_NOTICE = 'https://sellercentral.amazon.com/seller-forums/discussions/t/0046a66f-915a-4aa1-b343-d8f47ffcc4aa'
 const AMAZON_FAQ = 'https://sellercentral.amazon.com/help/hub/reference/external/GT86AHE3YMNCB4P4'
 const IRS_WHAT = 'https://www.irs.gov/businesses/what-to-do-with-form-1099-k'
 const IRS_UNDERSTAND = 'https://www.irs.gov/businesses/understanding-your-form-1099-k'
@@ -43,7 +45,7 @@ export default function Amazon1099KReconciliation() {
       <h1 className="font-display font-bold text-4xl text-navy leading-tight mb-6">Why doesn&rsquo;t my Amazon 1099-K match my reports or my payouts?</h1>
 
       <div className="blog-content">
-        <p><strong>Your Amazon 1099-K is not supposed to match your bank deposits. It shows what buyers paid, before fees and refunds. It can also differ from your Seller Central reports, because Amazon builds the form by shipment date and those reports by order date.</strong></p>
+        <p><strong>Your Amazon 1099-K is not supposed to match your bank deposits. It shows what buyers paid, before fees and refunds. It can also differ from your Seller Central reports, because Amazon builds the form by shipment date and those reports can use a different date.</strong></p>
         <p>So there are two separate questions: does the form agree with Amazon&rsquo;s own reports, and how do you get from the form to the cash you received? Answer them in that order.</p>
 
         <h2>What does Box 1a include?</h2>
@@ -63,7 +65,8 @@ export default function Amazon1099KReconciliation() {
           <li>Filter the type column to Order. Refund rows stay out.</li>
           <li>Total product sales, shipping credits, gift wrap credits, the tax columns for each, promotional rebates and promotional rebates tax. The two rebate columns are normally negative.</li>
         </ul>
-        <p>Then adjust for the new year. An order placed on December 30 and shipped on January 2 is in this year&rsquo;s report but on next year&rsquo;s form. Do the same check for last December.</p>
+        <p>Then check the orders around the new year. The form goes by shipment date. Amazon&rsquo;s 1099-K help page says the reports go by order date, but Amazon announced in 2026 that reports starting January 1, 2025 or later <a href={AMAZON_NOTICE} target="_blank" rel="noopener">go by posted date</a>. That notice does not say how the posted date relates to the shipment date.</p>
+        <p>So check before you adjust. Look up a few late December orders and compare the date in the report with the shipment date. Adjust only for an order that the report puts in one year and the shipment date puts in the other. Do the same for the December before.</p>
 
         <h3>Free 1099-K check</h3>
         <p>Enter your totals for the year on the form. Nothing you type leaves your browser.</p>
@@ -74,7 +77,7 @@ export default function Amazon1099KReconciliation() {
       <div className="blog-content">
         <h2>What if there is still a difference?</h2>
         <ul>
-          <li><strong>Order dates near January 1.</strong> Look up the shipment date for late December orders in both years.</li>
+          <li><strong>Orders near January 1.</strong> Compare the report date with the shipment date for late December orders in both years.</li>
           <li><strong>Sales tax.</strong> Compare the gap with your tax columns. If they match, tax Amazon collected and sent to the states may be in your report total but not on the form. Amazon&rsquo;s help page treats this tax differently for 2018 and earlier forms.</li>
           <li><strong>Invoiced orders.</strong> Amazon counts these by the date you received the funds, and they come in a separate report.</li>
           <li><strong>Other Amazon services.</strong> The form can include Amazon Pay and other Amazon payment services, not only marketplace sales.</li>
@@ -110,7 +113,7 @@ export default function Amazon1099KReconciliation() {
       </section>
 
       <p className="text-xs text-gray-600 leading-relaxed mt-8">
-        By Arnold Dizon, a tax preparer who holds an IRS PTIN and founder of ARJE Bookkeeping &amp; Tax Services in Henderson, Nevada. Sources read December 22, 2026. General information only, not tax or accounting advice for your situation. Amazon and eBay do not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
+        By Arnold Dizon, a tax preparer who holds an IRS PTIN and founder of ARJE Bookkeeping &amp; Tax Services in Henderson, Nevada. Sources read December 22 and 23, 2026. General information only, not tax or accounting advice for your situation. Amazon and eBay do not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
       </p>
     </article>
   )

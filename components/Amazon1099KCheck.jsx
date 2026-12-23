@@ -37,7 +37,7 @@ export default function Amazon1099KCheck() {
             <span className="block font-display font-bold text-2xl text-navy my-2">Difference: {money(result.difference)}</span>
             {result.difference === 0 && <span>The form agrees with your reports. That does not check your fees, refunds or books.</span>}
             {result.difference !== 0 && result.tax > 0 && Math.abs(result.difference) === result.tax && <span>The gap equals your sales tax figure exactly, so start with how tax was counted.</span>}
-            {result.difference !== 0 && Math.abs(result.difference) !== result.tax && <span>Work through the checks below, starting with order and shipment dates around the new year.</span>}
+            {result.difference !== 0 && Math.abs(result.difference) !== result.tax && <span>Work through the checks below, starting with report and shipment dates around the new year.</span>}
           </>
         )}
       </div>
