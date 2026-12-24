@@ -1,3 +1,4 @@
+import SellerListSignup from '@/components/SellerListSignup'
 import SellerResources from '@/components/SellerResources'
 import TrackedLink from '@/components/TrackedLink'
 import { siteConfig } from '@/lib/data'
@@ -59,6 +60,8 @@ export default function SellerResourcesPage() {
             Take the Books Health Check
           </TrackedLink>
         </section>
+
+        <SellerListSignup placement="seller_resources" />
 
         <p className="text-xs text-gray-600 leading-relaxed mt-8">
           Kept by Arnold Dizon, a tax preparer who holds an IRS PTIN and founder of ARJE Bookkeeping &amp; Tax Services in Henderson, Nevada. This page is general information, not tax or accounting advice for your situation. The summaries are ours; the linked page is the authority, and it can change after we check it. Amazon, eBay, Shopify and Intuit do not sponsor or endorse this page.

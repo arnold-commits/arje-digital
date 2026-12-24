@@ -2,6 +2,7 @@ import Link from 'next/link'
 import Amazon1099KCheck from '@/components/Amazon1099KCheck'
 import Check1099KOffer from '@/components/Check1099KOffer'
 import OwnOffer from '@/components/OwnOffer'
+import SellerListSignup from '@/components/SellerListSignup'
 import TrackedLink from '@/components/TrackedLink'
 import { siteConfig } from '@/lib/data'
 
@@ -114,6 +115,8 @@ export default function Amazon1099KReconciliation() {
           <TrackedLink href="/books-health-check" event="health_check_click" data={{ placement: 'amazon_1099k' }} className="text-white font-bold text-sm underline underline-offset-4 hover:text-gold">Or take the free Books Health Check</TrackedLink>
         </div>
       </section>
+
+      <SellerListSignup placement="amazon_1099k" />
 
       <p className="text-xs text-gray-600 leading-relaxed mt-8">
         By Arnold Dizon, a tax preparer who holds an IRS PTIN and founder of ARJE Bookkeeping &amp; Tax Services in Henderson, Nevada. Sources read December 22 and 23, 2026. General information only, not tax or accounting advice for your situation. Amazon and eBay do not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
