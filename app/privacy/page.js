@@ -12,6 +12,7 @@ export default function PrivacyPage() {
         <h2 className="font-display font-bold text-lg text-navy pt-4">Information We Collect</h2>
         <p>When you purchase a product through ClickBank, Gumroad, or other platforms, those platforms collect your payment and contact information. We receive your name and email address for product delivery and support purposes.</p>
         <p>If you order the 1099-K Check, Stripe processes your payment. We use the amounts and reports you send us only to complete your check. We use AI software to help with the math, and Arnold Dizon reviews every report. We delete the files you send 30 days after we send your report. We keep our report and the order record.</p>
+        <p>If you sign up for our monthly seller email, Kit (kit.com), the service that sends it, collects and stores your email address for us. We use it only to send that email, which can include offers for our own products and services. You can unsubscribe from any email.</p>
         <h2 className="font-display font-bold text-lg text-navy pt-4">How We Use Your Information</h2>
         <p>We use your information to deliver purchased products, provide customer support, send product updates, and improve our offerings. We do not sell or rent your personal information to third parties.</p>
         <h2 className="font-display font-bold text-lg text-navy pt-4">Third-Party Services</h2>
