@@ -36,6 +36,7 @@ const GUIDES = [
   { name: 'Amazon and eBay Seller Bookkeeping Resources', url: `${siteConfig.url}/seller-bookkeeping-resources/`, text: 'Free directory of checked links to IRS, Amazon, eBay, QuickBooks and state pages, sorted by the seller bookkeeping or tax question each one answers.' },
   { name: 'Why Your Amazon 1099-K Doesn’t Match Your Reports or Payouts', url: `${siteConfig.url}/amazon-1099-k-reconciliation/`, text: 'Why the form differs from Seller Central reports and bank deposits (gross sales, shipment date versus report date), how to tie them, and a free in-browser calculator.' },
   { name: 'Amazon FBA Fee Changes for 2027', url: `${siteConfig.url}/amazon-fba-fee-changes-2027/`, text: 'US FBA fee changes by start date (January 15, February 1 and February 17, 2027), old and new fulfillment and storage rates, and what to update in the books.' },
+  { name: 'Is the 1099-NEC Limit $2,000 for 2026?', url: `${siteConfig.url}/1099-nec-threshold-2026/`, text: 'Federal 1099-NEC and 1099-MISC amounts for payments made in 2026, what stayed at $600 or $10, which payments to leave out, the February 1, 2027 due date, e-filing and late penalties.' },
 ]
 
 function productLine(p) {
