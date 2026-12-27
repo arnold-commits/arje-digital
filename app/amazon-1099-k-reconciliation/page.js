@@ -100,6 +100,7 @@ export default function Amazon1099KReconciliation() {
 
         <h2>What if I didn&rsquo;t get a 1099-K?</h2>
         <p>Marketplaces must send one when your payments are <a href={IRS_UNDERSTAND} target="_blank" rel="noopener">more than $20,000 and you have more than 200 transactions</a>. Some states set lower limits. Business income is reportable with or without the form. Amazon provides it by January 31, in the Tax Document Library, and only the primary account user can open it there.</p>
+        <p>Did you pay contractors yourself? That is a different form with a different limit. See <Link href="/1099-nec-threshold-2026/">the 1099-NEC limit for 2026</Link>.</p>
 
         <h2>Is eBay&rsquo;s 1099-K the same?</h2>
         <p>Not quite. <a href={EBAY} target="_blank" rel="noopener">eBay leaves out sales tax and canceled transactions</a>, and goes by the date it processed the funds. It also offers a 1099-K detailed report that lists every transaction behind the total, so start there.</p>
