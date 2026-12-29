@@ -1,9 +1,9 @@
 import { siteConfig } from '@/lib/data'
 
 export const metadata = {
-  title: "Contact ARJE Bookkeeping & Tax",
+  title: "Contact ARJE Bookkeeping and Tax Services",
   description:
-    "Email arnold@arjebookkeeping.com for bookkeeping, tax, and product questions. Henderson, Nevada. We respond within one business day.",
+    "Email arnold@arjebookkeeping.com for bookkeeping and product questions. Henderson, Nevada. We respond within one business day.",
 }
 
 export default function ContactPage() {

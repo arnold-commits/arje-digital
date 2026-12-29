@@ -25,7 +25,7 @@ export default function Nav() {
           <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-teal to-gold flex items-center justify-center text-white font-bold text-sm font-display transition-transform group-hover:scale-110">A</div>
           <div>
             <span className="text-white font-display font-bold text-base tracking-tight">{siteConfig.name}</span>
-            <span className="hidden sm:inline lg:hidden xl:inline text-white/40 text-xs ml-2 font-body whitespace-nowrap">by ARJE Bookkeeping & Tax</span>
+            <span className="hidden sm:inline lg:hidden xl:inline text-white/40 text-xs ml-2 font-body whitespace-nowrap">Amazon Seller Bookkeeping</span>
           </div>
         </Link>
 

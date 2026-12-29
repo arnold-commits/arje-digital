@@ -8,7 +8,7 @@ export default function TermsPage() {
       <h1 className="font-display font-bold text-3xl text-navy mb-6">Terms of Service</h1>
       <p className="text-gray-500 text-sm mb-8">Last updated: April 2026</p>
       <div className="prose prose-gray max-w-none text-sm text-gray-600 leading-relaxed space-y-4">
-        <p>By purchasing and using products from ARJE Digital (a DBA of ARJE Bookkeeping & Tax Services), you agree to the following terms.</p>
+        <p>By purchasing and using products from ARJE Bookkeeping and Tax Services, you agree to the following terms.</p>
         <h2 className="font-display font-bold text-lg text-navy pt-4">Products and Delivery</h2>
         <p>All products are digital downloads delivered immediately upon purchase via email or direct download link. Products include Google Sheets templates, Google Docs, automation guides, and video tutorials. All products are designed for use with free Google Workspace tools.</p>
         <h2 className="font-display font-bold text-lg text-navy pt-4">Refund Policy</h2>

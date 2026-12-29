@@ -1,7 +1,7 @@
 import TrackedLink from "@/components/TrackedLink";
 
 export const metadata = {
-  title: { absolute: "Get Help With Your Books — ARJE Bookkeeping & Tax" },
+  title: { absolute: "Get Help With Your Books — ARJE Bookkeeping and Tax Services" },
   description:
     "Tell us where your books stand. Within one business day you get a clear next step: a Foundation Diagnosis, a cleanup quote, a monthly plan, or a referral.",
 };
@@ -118,7 +118,7 @@ export default function GetHelpPage() {
           </a>
         </div>
         <p className="mt-4 text-sm text-[#1a1a2e]/75">
-          Every reply is written by Arnold Dizon, IRS PTIN holder and QuickBooks Online ProAdvisor. There is no sales team and nothing automated decides what you&rsquo;re quoted.
+          Every reply is written by Arnold Dizon, QuickBooks Online ProAdvisor. There is no sales team and nothing automated decides what you&rsquo;re quoted.
         </p>
       </section>
 
@@ -142,8 +142,8 @@ export default function GetHelpPage() {
         {/* Trust footer */}
         <div className="mt-8 text-center text-sm text-[#1a1a2e]/75">
           <p>
-            ARJE Bookkeeping &amp; Tax Services · Henderson, NV ·
-            IRS PTIN holder · arnold@arjebookkeeping.com
+            ARJE Bookkeeping and Tax Services · Henderson, NV ·
+            QuickBooks Online ProAdvisor · arnold@arjebookkeeping.com
           </p>
         </div>
       </section>

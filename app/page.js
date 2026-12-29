@@ -12,13 +12,13 @@ export default function Home() {
         <div className="absolute bottom-[-60px] left-[-40px] w-60 h-60 rounded-full" style={{ background: 'radial-gradient(circle, rgba(233,196,106,0.12) 0%, transparent 70%)' }} />
         
         <div className="max-w-3xl mx-auto px-5 py-24 text-center relative">
-          <p className="animate-fade-up stagger-1 text-gold text-xs font-bold tracking-[3px] uppercase mb-5">Tax Preparer · IRS PTIN Holder · Henderson, NV</p>
+          <p className="animate-fade-up stagger-1 text-gold text-xs font-bold tracking-[3px] uppercase mb-5">QuickBooks Online ProAdvisor · Henderson, NV</p>
           <h1 className="animate-fade-up stagger-2 font-display font-extrabold text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1] mb-6">
             Bookkeeping and cleanup for{' '}
             <span className="gradient-text">Amazon sellers.</span>
           </h1>
           <p className="animate-fade-up stagger-3 text-white/60 text-lg leading-relaxed max-w-xl mx-auto mb-10">
-            Bookkeeping, cleanup, and tax help for Amazon FBA sellers — plus templates and automations for bookkeepers and tax preparers. 100% Google Workspace.
+            Bookkeeping and cleanup for Amazon FBA sellers — plus templates and automations for bookkeepers and tax preparers. 100% Google Workspace.
           </p>
           <div className="animate-fade-up stagger-4 flex flex-wrap gap-4 justify-center">
             <TrackedLink href="/foundation-diagnosis" event="diagnosis_cta_click" data={{ placement: 'home_hero' }} className="px-7 py-4 bg-gold text-navy font-bold rounded-lg hover:opacity-90 transition-all text-sm tracking-wide">
@@ -53,7 +53,7 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-5 py-20">
         <p className="text-teal text-xs font-bold tracking-[3px] uppercase mb-3">Featured Products</p>
         <h2 className="font-display font-bold text-3xl text-navy mb-2">Built by a practitioner, for practitioners</h2>
-        <p className="text-gray-500 mb-10 max-w-lg">Every template and automation tested on real client work in a working tax and bookkeeping practice.</p>
+        <p className="text-gray-500 mb-10 max-w-lg">Every template and automation tested on real client work in a working bookkeeping practice.</p>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {products.slice(0, 3).map(p => (
@@ -89,7 +89,7 @@ export default function Home() {
         <h2 className="font-display font-bold text-3xl text-navy mb-10 text-center">Three audiences, one mission</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            { title: 'Amazon FBA Sellers', desc: 'Forensic cleanup, settlement reconciliation to the cent, and quarterly tax estimates — from a tax pro who holds an IRS PTIN.', icon: '📦', href: '/fba-bookkeeping-system' },
+            { title: 'Amazon FBA Sellers', desc: 'Forensic cleanup, and settlement reconciliation to the cent — from a QuickBooks Online ProAdvisor.', icon: '📦', href: '/fba-bookkeeping-system' },
             { title: 'Bookkeepers & CPAs', desc: 'Automate client onboarding, standardize workflows, and scale to 50+ clients without hiring staff.', icon: '📊' },
             { title: 'Tax Preparers', desc: 'Streamline intake, track documents, and eliminate the manual chase every tax season.', icon: '📋' },
           ].map(item => {

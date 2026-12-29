@@ -58,7 +58,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-white/55 text-xs">&copy; 2026 {siteConfig.name}. A DBA of ARJE Bookkeeping & Tax Services. All rights reserved.</p>
+          <p className="text-white/55 text-xs">&copy; 2026 ARJE Bookkeeping and Tax Services. All rights reserved.</p>
           <div className="flex gap-5">
             <Link href="/privacy" className="text-white/55 text-xs hover:text-white/80 transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="text-white/55 text-xs hover:text-white/80 transition-colors">Terms of Service</Link>
