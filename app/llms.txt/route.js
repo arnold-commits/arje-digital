@@ -48,12 +48,12 @@ export async function GET() {
   const posts = await getBlogPosts(20)
 
   const lines = [
-    `# ${siteConfig.name} / ARJE Bookkeeping & Tax Services`,
+    `# ${siteConfig.name} / ARJE Bookkeeping and Tax Services`,
     '',
-    '> Forensic Amazon FBA and eBay bookkeeping, cleanup, and tax services for',
+    '> Forensic Amazon FBA and eBay bookkeeping and cleanup for',
     '> e-commerce sellers, plus digital templates and SaaS tools for bookkeepers',
-    '> and tax preparers. Founder: Arnold Dizon, IRS PTIN holder',
-    '> and QuickBooks Online ProAdvisor. Henderson, Nevada.',
+    '> and tax preparers. Founder: Arnold Dizon,',
+    '> QuickBooks Online ProAdvisor. Henderson, Nevada.',
     '',
     '## Services',
     ...SERVICES.map(s => `- [${s.name}](${s.url}): ${s.text}`),

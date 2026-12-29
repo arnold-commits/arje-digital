@@ -161,7 +161,7 @@ export default function AmazonFbaFeeChanges2027() {
       </section>
 
       <p className="text-xs text-gray-600 leading-relaxed mt-8">
-        By Arnold Dizon, a tax preparer who holds an IRS PTIN and founder of ARJE Bookkeeping &amp; Tax Services in Henderson, Nevada. Sources read December 23, 2026. Amazon can change its fees, so check the linked page before you set a price. General information only, not tax or accounting advice for your situation. Amazon does not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
+        By Arnold Dizon, a QuickBooks Online ProAdvisor and founder of ARJE Bookkeeping and Tax Services in Henderson, Nevada. Sources read December 23, 2026. Amazon can change its fees, so check the linked page before you set a price. General information only, not tax or accounting advice for your situation. Amazon does not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
       </p>
     </article>
   )

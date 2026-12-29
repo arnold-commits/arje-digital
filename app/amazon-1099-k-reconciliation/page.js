@@ -120,7 +120,7 @@ export default function Amazon1099KReconciliation() {
       <SellerListSignup placement="amazon_1099k" />
 
       <p className="text-xs text-gray-600 leading-relaxed mt-8">
-        By Arnold Dizon, a tax preparer who holds an IRS PTIN and founder of ARJE Bookkeeping &amp; Tax Services in Henderson, Nevada. Sources read December 22 and 23, 2026. General information only, not tax or accounting advice for your situation. Amazon and eBay do not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
+        By Arnold Dizon, a QuickBooks Online ProAdvisor and founder of ARJE Bookkeeping and Tax Services in Henderson, Nevada. Sources read December 22 and 23, 2026. General information only, not tax or accounting advice for your situation. Amazon and eBay do not sponsor or endorse this page. More official links: <Link href="/seller-bookkeeping-resources/" className="underline">seller bookkeeping resources</Link>.
       </p>
     </article>
   )

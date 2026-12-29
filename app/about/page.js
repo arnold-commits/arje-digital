@@ -4,7 +4,7 @@ import TrackedLink from '@/components/TrackedLink'
 export const metadata = {
   title: "About ARJE Digital",
   description:
-    "Arnold and Jean Dizon run ARJE Bookkeeping & Tax Services in Henderson, NV: forensic Amazon FBA bookkeeping, tax prep, and practitioner-built tools.",
+    "Arnold and Jean Dizon run ARJE Bookkeeping and Tax Services in Henderson, NV: forensic Amazon FBA bookkeeping and practitioner-built tools.",
 }
 
 export default function AboutPage() {
@@ -20,7 +20,7 @@ export default function AboutPage() {
             <div className="w-14 h-14 rounded-full bg-gradient-to-br from-teal to-gold flex items-center justify-center text-white font-display font-bold text-xl">AD</div>
             <div>
               <h2 className="font-display font-bold text-xl text-navy">Arnold Dizon</h2>
-              <p className="text-teal text-sm font-medium">Founder & Tax Preparer · IRS PTIN Holder</p>
+              <p className="text-teal text-sm font-medium">Founder · QuickBooks Online ProAdvisor</p>
             </div>
           </div>
           <p className="text-gray-600 leading-relaxed mb-3">
@@ -51,7 +51,7 @@ export default function AboutPage() {
           <h2 className="font-display font-bold text-xl text-navy mb-4">What ARJE Digital stands for</h2>
           <div className="space-y-4 text-gray-600 leading-relaxed">
             <p>
-              ARJE Digital is the digital products division of ARJE Bookkeeping & Tax Services. We build templates, automations, and SaaS tools for three audiences: bookkeepers and CPAs, tax preparers, and Amazon FBA sellers.
+              ARJE Digital is the digital products division of ARJE Bookkeeping and Tax Services. We build templates, automations, and SaaS tools for three audiences: bookkeepers and CPAs, tax preparers, and Amazon FBA sellers.
             </p>
             <p>
               Our products are sold across multiple platforms including Gumroad, Etsy, ClickBank, and ClaudeSkills.ai. Everything we build runs on Google Workspace — no Microsoft Office required, no expensive monthly subscriptions.
@@ -66,7 +66,7 @@ export default function AboutPage() {
         <div className="rounded-xl p-8 border border-teal/30 bg-teal/5">
           <h2 className="font-display font-bold text-xl text-navy mb-3">Working with Amazon sellers</h2>
           <p className="text-gray-600 leading-relaxed mb-4">
-            The practice side of ARJE is forensic bookkeeping for Amazon and multi-marketplace sellers: settlement reconstruction to the cent, cleanup of books that were &ldquo;fixed&rdquo; once and are still wrong, and tax prep on top of books that can actually be filed. The first step is always the same and it never touches your file.
+            The practice side of ARJE is forensic bookkeeping for Amazon and multi-marketplace sellers: settlement reconstruction to the cent, and cleanup of books that were &ldquo;fixed&rdquo; once and are still wrong. The first step is always the same and it never touches your file.
           </p>
           <p className="text-gray-600 leading-relaxed">
             <TrackedLink href="/foundation-diagnosis" event="diagnosis_cta_click" data={{ placement: 'about' }} className="text-teal font-bold hover:underline">Foundation Diagnosis — $495, read-only, credited toward your cleanup or monthly bookkeeping →</TrackedLink>

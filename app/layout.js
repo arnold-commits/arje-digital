@@ -21,7 +21,7 @@ export const metadata = {
     title: DEFAULT_TITLE,
     description: siteConfig.description,
     locale: 'en_US',
-    images: [{ url: '/og/default.png', width: 1200, height: 630, alt: 'ARJE Digital — forensic Amazon FBA bookkeeping, cleanup, and tax help for sellers' }],
+    images: [{ url: '/og/default.png', width: 1200, height: 630, alt: 'ARJE Digital — forensic Amazon FBA bookkeeping, cleanup, and reports for sellers' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -42,7 +42,7 @@ const siteLd = {
     {
       '@type': ['Organization', 'ProfessionalService'],
       '@id': ORG_ID,
-      name: 'ARJE Bookkeeping & Tax Services',
+      name: 'ARJE Bookkeeping and Tax Services',
       alternateName: siteConfig.name,
       url: siteConfig.url,
       email: siteConfig.email,
@@ -58,7 +58,7 @@ const siteLd = {
       '@type': 'Person',
       '@id': PERSON_ID,
       name: 'Arnold Dizon',
-      jobTitle: 'Tax preparer · IRS PTIN holder · QuickBooks Online ProAdvisor',
+      jobTitle: 'Bookkeeper · QuickBooks Online ProAdvisor',
       worksFor: { '@id': ORG_ID },
       url: `${siteConfig.url}/about/`,
       sameAs: [siteConfig.social.linkedin, siteConfig.social.twitter, siteConfig.social.amazonAuthor],

@@ -94,8 +94,8 @@ export default function Bookkeeping() {
         <p className="text-teal text-xs font-bold tracking-[3px] uppercase mb-3">Who I Am</p>
         <h2 className="font-display font-bold text-3xl text-navy mb-6">A practitioner, not a sales funnel</h2>
         <div className="space-y-4 text-gray-600 leading-relaxed">
-          <p>I'm Arnold Dizon, a tax preparer in Henderson, and I hold an IRS PTIN.</p>
-          <p>I'm launching a small bookkeeping practice alongside the tax work. The first 10 clients get a founding rate that won't be offered again, and they get me directly — not a junior, not a virtual assistant offshore.</p>
+          <p>I'm Arnold Dizon, a bookkeeper in Henderson and a QuickBooks Online ProAdvisor.</p>
+          <p>I'm launching a small bookkeeping practice. The first 10 clients get a founding rate that won't be offered again, and they get me directly — not a junior, not a virtual assistant offshore.</p>
           <p>If you've been doing your own books in QuickBooks or piecing it together in spreadsheets, this is built for you.</p>
         </div>
       </section>
@@ -157,9 +157,6 @@ export default function Bookkeeping() {
           ))}
         </div>
 
-        <p className="text-center text-gray-500 text-xs mt-8 max-w-2xl mx-auto">
-          Tier 3+ (bookkeeping + annual tax return bundled, $695/mo) is available for new clients but not part of the founding offer — annual tax pricing runs on a different cycle.
-        </p>
       </section>
 
       {/* THE CATCH */}

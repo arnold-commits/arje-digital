@@ -8,7 +8,7 @@ export default function DisclaimerPage() {
       <h1 className="font-display font-bold text-3xl text-navy mb-6">Earnings Disclaimer</h1>
       <p className="text-gray-500 text-sm mb-8">Last updated: April 2026</p>
       <div className="prose prose-gray max-w-none text-sm text-gray-600 leading-relaxed space-y-4">
-        <p>ARJE Digital (a DBA of ARJE Bookkeeping & Tax Services) provides digital templates, automation tools, and educational resources for bookkeepers, tax preparers, and Amazon sellers. The following disclaimer applies to all products and content.</p>
+        <p>ARJE Bookkeeping and Tax Services provides digital templates, automation tools, and educational resources for bookkeepers, tax preparers, and Amazon sellers. The following disclaimer applies to all products and content.</p>
         <h2 className="font-display font-bold text-lg text-navy pt-4">No Guarantee of Results</h2>
         <p>The products and templates provided by ARJE Digital are tools designed to help organize and automate business processes. Individual results vary based on effort, experience, market conditions, and other factors. We make no guarantees regarding specific outcomes, time savings, or income levels.</p>
         <h2 className="font-display font-bold text-lg text-navy pt-4">Not Professional Advice</h2>
