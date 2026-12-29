@@ -30,7 +30,7 @@ const staticRoutes = [
   { path: '/1099-nec-threshold-2026/', lastModified: '2026-12-26', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/bookkeeping/', lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/solo-cpa-client-capacity-calculator/', lastModified: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/quarterly-estimated-taxes/', lastModified: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/quarterly-estimated-taxes/', lastModified: '2026-12-29', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/fba-bookkeeping-system/', lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/bookkeeper-hourly-rate-calculator/', lastModified: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/blog/', lastModified: '2026-10-31', changeFrequency: 'weekly', priority: 0.6 },
