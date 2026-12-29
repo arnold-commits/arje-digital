@@ -5,7 +5,9 @@
     { "source": "/arnold-dizon", "destination": "/about/", "permanent": true },
     { "source": "/arnold-dizon/", "destination": "/about/", "permanent": true },
     { "source": "/products/fba-reimbursement-calculator", "destination": "https://blog.arjebookkeeping.com/fba-reimbursement-audit-guide/", "permanent": true },
-    { "source": "/products/fba-reimbursement-calculator/", "destination": "https://blog.arjebookkeeping.com/fba-reimbursement-audit-guide/", "permanent": true }
+    { "source": "/products/fba-reimbursement-calculator/", "destination": "https://blog.arjebookkeeping.com/fba-reimbursement-audit-guide/", "permanent": true },
+    { "source": "/products/quarterly-estimated-tax-calculator", "destination": "/products/", "permanent": false },
+    { "source": "/products/quarterly-estimated-tax-calculator/", "destination": "/products/", "permanent": false }
   ],
   "headers": [
     {

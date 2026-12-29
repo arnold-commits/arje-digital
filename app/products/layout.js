@@ -4,7 +4,7 @@
 export const metadata = {
   title: 'Digital Products for Accounting Pros & Sellers',
   description:
-    'Templates and calculators from a working practice: tax prep onboarding, capacity and rate calculators, FBA reimbursement and quarterly tax tools.',
+    'Templates and calculators from a working practice: tax prep onboarding, capacity and rate calculators, and monthly close tools.',
 }
 
 export default function ProductsLayout({ children }) {
