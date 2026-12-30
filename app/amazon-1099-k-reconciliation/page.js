@@ -99,7 +99,7 @@ export default function Amazon1099KReconciliation() {
         <p>The IRS says Box 1a is not adjusted for fees, credits, refunds, shipping or discounts, and that <a href={IRS_WHAT} target="_blank" rel="noopener">those items can be deducted from the gross amount</a> when your records support them. On Amazon, your own promotions are already out of the figure, so do not deduct them again. Sole proprietors report the activity on Schedule C.</p>
 
         <h2>What if I didn&rsquo;t get a 1099-K?</h2>
-        <p>Marketplaces must send one when your payments are <a href={IRS_UNDERSTAND} target="_blank" rel="noopener">more than $20,000 and you have more than 200 transactions</a>. Some states set lower limits. Business income is reportable with or without the form. Amazon provides it by January 31, in the Tax Document Library, and only the primary account user can open it there.</p>
+        <p>Marketplaces must send one when your payments are <a href={IRS_UNDERSTAND} target="_blank" rel="noopener">more than $20,000 and you have more than 200 transactions</a>. <Link href="/state-1099-k-limits-2026/">Some states set lower limits</Link>. Business income is reportable with or without the form. Amazon provides it by January 31, in the Tax Document Library, and only the primary account user can open it there.</p>
         <p>Did you pay contractors yourself? That is a different form with a different limit. See <Link href="/1099-nec-threshold-2026/">the 1099-NEC limit for 2026</Link>.</p>
 
         <h2>Is eBay&rsquo;s 1099-K the same?</h2>
